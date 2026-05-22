@@ -32,4 +32,4 @@ DevOps Engineer based in Bangalore. I build CI/CD pipelines, AWS infrastructure,
 
 ---
 
-Always up for a good infra conversation. The fastest way to reach me is email or [WhatsApp](https://wa.me/917073724825).
+
